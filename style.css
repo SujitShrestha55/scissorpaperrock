@@ -1,0 +1,199 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ 
+}
+.container{
+    display: grid;
+    width: 100vw;
+    grid-template-columns: 1fr 1fr 1fr;
+    
+    
+
+}
+.box{
+    width: 100px;
+    height: 15vh;
+ 
+    background: url(Screenshot\ 2025-03-20\ 154320.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    mix-blend-mode: color-burn;
+}
+
+  
+.box1{
+    width: 100px;
+    height: 15vh;
+
+    background: url(Screenshot\ 2025-03-20\ 154911.png);
+    background-size: contain;
+    background-repeat:no-repeat ;
+    mix-blend-mode: color-burn;
+}
+.box2{
+    width: 100px;
+    height: 15vh;
+
+    background: url(Screenshot\ 2025-03-20\ 154939.png);
+    background-size: contain;
+    background-repeat:no-repeat ;
+    mix-blend-mode: color-burn;
+}
+
+
+
+
+.rock,.paper,.scissor{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+button{
+    animation: swing 1s;
+    background-color: rebeccapurple;
+    width:auto;
+    height: 40px;
+    color: white;
+    font-size: bolder;
+    font-size: 1.5rem;
+    border-radius: 8px;
+
+
+}
+button:hover{
+    animation: swing 1s;
+    background-color: rgb(146, 82, 210);
+    width: 80px;
+    height: 40px;
+    color: white;
+    font-size: bolder;
+    font-size: 1.5rem;
+    border-radius: 8px;
+
+
+}
+
+.imgs{
+    width: 100vw;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    justify-content: space-evenly;
+    position: relative;
+}
+.h1{
+    height: 100px;
+    margin-bottom: 20px;
+}
+.boxa{
+   
+    width: 190px;
+    height: 138px;
+    background-image: url(r.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation: swing 1.5s linear infinite;
+    mix-blend-mode: color-burn;
+}
+.boxb{
+   
+    width: 190px;
+    height: 138px;
+    background-image: url(ri.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation: swing 1.5s linear infinite;
+    mix-blend-mode: color-burn;
+    
+}
+.boxr{
+    width: 190px;
+    height: 138px;
+    background-image: url(r.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    mix-blend-mode: color-burn;
+    
+}
+.boxp{
+    width: 190px;
+    height: 138px;
+    background-image: url(p.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    mix-blend-mode: color-burn;
+}
+.boxs{
+    width: 190px;
+    height: 138px;
+    background-image: url(s.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    mix-blend-mode: color-burn;
+}
+.boxir{
+    width: 190px;
+    height: 138px;
+    background-image: url(ri.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    mix-blend-mode: color-burn;
+}
+.boxip{
+    width: 190px;
+    height: 138px;
+    background-image: url(pi.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    mix-blend-mode: color-burn;
+}
+.boxis{
+    width: 190px;
+    height: 138px;
+    background-image: url(si.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    mix-blend-mode: color-burn;
+}
+
+
+@keyframes swing {
+    0% {
+        transform: rotateZ(0deg) translate(0, 0);
+    }
+    20% {
+        transform: rotateZ(20deg) translate(15px, -5px);
+    }
+    40% {
+        transform: rotateZ(-10deg) translate(-15px, 2px);
+    }
+    60% {
+        transform: rotateZ(11deg) translate(10px, -1px);
+    }
+    80% {
+        transform: rotateZ(0deg) translate(0, 0);
+    }
+}
+.result{
+    width: 100vw;
+    height: 50px;
+    margin-top:50px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}

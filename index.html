@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+   
+    <h1 class="h1">Choose:</h1>
+    <div class="container">
+        <div onclick ="play('rock');"class="rock"><div class="box"></div><p>rock</p></div>
+        <div onclick ="play('paper');"class="paper"><div class="box1"></div><p>paper</p></div>
+        <div onclick ="play('scissor');"class="scissor"><div class="box2"></div><p>scissor</p></div>
+      
+       
+    </div>
+    <div class="result"> <h1>Play</h1></div>
+   
+       
+    <audio id="winSound"><source src="mixkit-achievement-bell-600.wav"></source></audio>
+    <audio id="loseSound"><source src="mixkit-horror-lose-2028.wav"></source></audio>
+    <audio id="drawSound"><source src="mixkit-cartoon-sad-party-horn-527.wav"></source></audio>
+   
+
+
+    
+</body>
+<script src="script.js"></script>
+</html>
